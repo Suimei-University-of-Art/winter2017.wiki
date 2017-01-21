@@ -1,3 +1,5 @@
+[比赛链接](https://vjudge.net/contest/148079)
+
 ABC略去不表
 
 D
