@@ -31,3 +31,4 @@
 - [Google Code Jam](https://code.google.com/codejam)
 	- 还包含分布式算法竞赛 Distributed Code Jam(DCJ)
 - [TopCoder Open 2017](https://tco17.topcoder.com/)
+- [Yandex Algorithm 2017](https://contest.yandex.com/algorithm2017/)
