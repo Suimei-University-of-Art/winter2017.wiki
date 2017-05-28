@@ -14,6 +14,6 @@
 **组队比赛**（主要在八月组织，不建议自行训练）
 - [ACM-ICPC Live Archive](https://icpcarchive.ecs.baylor.edu/)
 	- 收集了世界范围内绝大多数 regional
-- [opentrains](opentrains.snarknews.info/~ejudge/)
+- [opentrains](http://opentrains.snarknews.info/~ejudge/)
 	- 俄罗斯的主要队伍训练平台，八月会分发账号
 - OpenCup
