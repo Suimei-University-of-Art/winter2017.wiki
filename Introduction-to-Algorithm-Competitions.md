@@ -1,0 +1,17 @@
+**比赛信息聚合**
+- [acmicpc.info](http://acmicpc.info/archives/224)
+- [clist.by](http://clist.by/)
+
+**个人比赛**
+- [AtCoder](https://atcoder.jp/)
+	- 分为 Beginner、Regular、Grand 三个级别，rating 高的不能参加较低水平的比赛，其他无限制。建议做 Regualr 和 Grand。
+- [Codeforces](http://codeforces.com/contests)
+- [TopCoder](https://www.topcoder.com)
+	- 比赛需要 Java 客户端或者在线 Arena（https://arena.topcoder.com/）。
+
+**组队比赛**（主要在八月组织，不建议自行训练）
+- [ACM-ICPC Live Archive](https://icpcarchive.ecs.baylor.edu/)
+	- 收集了世界范围内绝大多数 regional
+- [opentrains](opentrains.snarknews.info/~ejudge/)
+	- 俄罗斯的主要队伍训练平台，八月会分发账号
+- OpenCup
