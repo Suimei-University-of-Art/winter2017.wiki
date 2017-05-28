@@ -31,4 +31,6 @@
 - [Google Code Jam](https://code.google.com/codejam)
 	- 还包含分布式算法竞赛 Distributed Code Jam(DCJ)
 - [TopCoder Open 2017](https://tco17.topcoder.com/)
-- [Yandex Algorithm 2017](https://contest.yandex.com/algorithm2017/)
+- [Yandex Algorithm](https://algorithm.contest.yandex.com/)
+- [Russian Code Cup](http://www.russiancodecup.ru/en/)
+- [Snack Down](https://www.codechef.com/snackdown)
